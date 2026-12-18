@@ -1,2 +1,5 @@
 # knittingplus
-A mod that adds knitting to Minecraft
+Welcome to the Knitting+ repository!
+
+Download the mod on CurseForge: 
+Download the mod on Modrinth:
